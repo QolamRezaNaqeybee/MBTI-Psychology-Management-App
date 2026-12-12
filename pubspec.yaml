@@ -1,0 +1,52 @@
+name: mbti_psychology_management_app
+description: اپلیکیشن تست روانشناسی و مدیریت کاربردی مایرز-بریگز (MBTI) - ایده و کاربری غلامرضا نقیبی
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # رابط کاربری و آیکون
+  cupertino_icons: ^1.0.6
+
+  # ذخیره‌سازی محلی
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+
+  # تولید PDF فارسی
+  pdf: ^3.10.8
+  printing: ^5.12.0
+
+  # تولید فایل DOCX
+  docx_template: ^0.4.0
+
+  # نمودار
+  fl_chart: ^0.66.2
+
+  # کار با فایل و اشتراک‌گذاری
+  share_plus: ^7.2.2
+  open_file: ^3.3.2
+
+  # فونت فارسی
+  google_fonts: ^6.1.0
+
+  # تاریخ شمسی (در صورت نیاز)
+  shamsi_date: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # فونت‌های فارسی بعداً اینجا اضافه می‌شوند
+  # assets:
+  #   - assets/fonts/
